@@ -70,12 +70,12 @@
       line("comandos disponíveis:", "ok");
       line("  projetos    lista os projetos\n  nova · planilhas · extreme · aurora · resenha\n  whoami      quem sou eu\n  stack       tecnologias que uso\n  baixar      baixar a Aurora (Windows)\n  github      abrir meu GitHub\n  limpar      limpar a tela");
     },
-    whoami() { line("Rian Alves: desenvolvedor, estudante de ADS (4º período).\nCrio programas que resolvem problemas do meu dia a dia."); },
+    whoami() { line("Rian Alves: desenvolvedor, estudante de ADS (4º período concluído).\nCrio programas que resolvem problemas do meu dia a dia."); },
     projetos() {
       Object.values(PROJECTS).forEach((p) => line(`${projBtn(p)}  <span>${p.tag}</span>`));
       line("dica: clique num nome ou digite o nome do projeto", "ok");
     },
-    stack() { line("linguagens:  Python · C# · GDScript · JavaScript · TypeScript\nframeworks:  .NET/WPF · Godot 4 · React · Electron · PySide6\nnuvem/IA:    Firebase · Cloudflare · WebRTC · Ollama · Whisper"); setTimeout(() => go("stack"), 500); },
+    stack() { line("linguagens:  Python · C# · GDScript · JavaScript · TypeScript\nframeworks:  .NET/WPF · Godot 4 · React · Electron · PySide6\nnuvem:       Firebase · Cloudflare · WebRTC\nIA:          Claude Code · Claude · Meshy · Ollama · Whisper"); setTimeout(() => go("stack"), 500); },
     github() { line('abrindo <a href="https://github.com/RianAlvesTi" target="_blank" rel="noopener noreferrer">github.com/RianAlvesTi</a> …'); open("https://github.com/RianAlvesTi", "_blank", "noopener"); },
     baixar() { line('baixando o instalador da Aurora (Windows 11) … <a href="https://github.com/RianAlvesTi/aurora/releases/latest/download/Instalar-Aurora.exe">Instalar-Aurora.exe</a>', "out"); location.href = "https://github.com/RianAlvesTi/aurora/releases/latest/download/Instalar-Aurora.exe"; },
     limpar() { body.innerHTML = ""; },
