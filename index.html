@@ -3,100 +3,438 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfólio de Rian Alves: design gráfico, materiais digitais, organização de dados e planilhas. Conheça projetos e estudos práticos.">
-  <meta name="theme-color" content="#101626">
-  <title>Rian Alves | Portfólio</title>
+  <title>Rian Alves | Desenvolvedor</title>
+  <meta name="description" content="Portfólio de desenvolvedor de Rian Alves: assistente por voz com IA local, personalizador do Windows 11, jogo de motocross em Godot, app de finanças em PWA e app de call com transmissão em alta qualidade.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rian Alves | Desenvolvedor">
+  <meta property="og:description" content="Cinco programas de verdade, do desktop ao jogo 3D. Veja, teste e baixe.">
+  <meta property="og:url" content="https://rianalvesti.github.io/">
+  <meta property="og:image" content="https://rianalvesti.github.io/img/extreme-capa.webp">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#principal">Pular para o conteúdo</a>
-  <div class="site-glow" aria-hidden="true"></div>
-  <header class="site-header">
-    <div class="container nav-bar">
-      <a class="brand" href="#inicio" aria-label="Rian Alves, voltar ao início"><span class="brand-mark">RA<span class="brand-dot">.</span></span><span class="brand-name">Rian Alves<span class="brand-sub">portfólio</span></span></a>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
-      <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
-        <a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a class="nav-cta" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="logo" href="#inicio" aria-label="Rian Alves, voltar ao início">
+        <span class="logo-prompt">&gt;_</span><span class="logo-name">rian<span>.dev</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#stack">Stack</a>
+        <a href="#sobre">Sobre</a>
+        <a href="https://github.com/RianAlvesTi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
+      <button class="cmdk-btn" type="button" id="cmdk-open" aria-label="Abrir atalhos (Ctrl+K)">
+        <span>Ir para…</span><kbd>Ctrl</kbd><kbd>K</kbd>
+      </button>
+      <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
     </div>
   </header>
+
   <main id="principal">
-    <section class="hero container" id="inicio">
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap" id="inicio">
       <div class="hero-copy">
-        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span> DESIGN, DADOS & TECNOLOGIA</span>
-        <h1>Boas ideias merecem <span>ganhar forma.</span></h1>
-        <p class="hero-description">Sou Rian Alves, estudante de Análise e Desenvolvimento de Sistemas, com formação complementar em Design Gráfico. Reúno projetos de design, organização de documentos e dados, com atenção à clareza e aos detalhes.</p>
+        <p class="eyebrow"><span class="dot"></span>Desenvolvedor · ADS, 4º período</p>
+        <h1>Eu crio programas que <span class="hl">eu mesmo uso</span> todo dia.</h1>
+        <p class="lead">Sou o Rian. Pego um problema do meu dia a dia e transformo em programa: penso a ideia, defino como cada parte funciona, testo tudo e coloco no ar. O código eu construo junto com IA, que é a minha principal ferramenta de trabalho.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
-          <a class="button button-ghost" href="#sobre">Conheça meu perfil <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-primary" href="#projetos">Ver os projetos <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="https://github.com/RianAlvesTi" target="_blank" rel="noopener noreferrer">Meu GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="hero-tags" aria-label="Áreas de atuação"><span>Canva</span><span>Planilhas</span><span>Documentos</span><span>Design gráfico</span></div>
+        <dl class="stats">
+          <div><dt><span class="count" data-to="5">5</span></dt><dd>programas funcionando</dd></div>
+          <div><dt>+<span class="count" data-to="110">110</span> mil</dt><dd>linhas nos projetos</dd></div>
+          <div><dt><span class="count" data-to="6">6</span></dt><dd>linguagens</dd></div>
+        </dl>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="tile tile-back"><span class="tile-icon">✦</span><span>DESIGN & IDEIAS</span></div>
-        <div class="tile tile-center"><span class="tile-top"><span class="circle-3"></span><span>CRIAR / ORGANIZAR / EVOLUIR</span></span><span class="tile-monogram">R<span>.</span>A</span><span class="tile-bottom">ESTUDO · PRÁTICA · PROJETOS <i></i></span></div>
-        <div class="tile tile-front"><span class="small-symbol">↗</span><span>Detalhes que<br>fazem a diferença</span></div>
-        <div class="star star-1">✳</div><div class="star star-2">✦</div>
-      </div>
-    </section>
 
-    <div class="section-separator" aria-hidden="true"><div class="container separator-inner"><span>CRIATIVIDADE</span><b>✳</b><span>ORGANIZAÇÃO</span><b>✳</b><span>TECNOLOGIA</span></div></div>
-
-    <section class="section section-projects" id="projetos">
-      <div class="container">
-        <div class="section-top"><div><p class="section-label">01 / TRABALHOS SELECIONADOS</p><h2>Projetos que contam <em>minha trajetória.</em></h2></div><p class="section-lead">Uma seleção de artes originais, materiais digitais e um projeto demonstrativo de planilha. Cada trabalho mostra uma habilidade que venho desenvolvendo.</p></div>
-        <div class="filters" role="group" aria-label="Filtrar projetos">
-          <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">Todos</button>
-          <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Design gráfico</button>
-          <button type="button" class="filter-btn" data-filter="dados" aria-pressed="false">Planilhas & dados</button>
+      <div class="term" id="term" role="region" aria-label="Terminal interativo: digite ajuda">
+        <div class="term-bar">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="term-title">rian@dev: ~</span>
+          <span class="term-hint">clique e digite</span>
         </div>
-        <div class="project-grid" id="project-grid">
-          <article class="project-card project-featured" data-category="dados"><div class="project-image image-stock"><button type="button" class="project-zoom" aria-label="Ampliar imagem: Controle de estoque"><img src="planilha-estoque.webp" alt="Painel da planilha demonstrativa de controle de estoque: indicadores de produtos, unidades e alertas" loading="eager"></button><span class="image-overlay">PROJETO DEMONSTRATIVO · DADOS FICTÍCIOS</span></div><div class="project-info"><div class="project-tags"><span>Excel</span><span>Planilhas</span><span>Dados fictícios</span></div><div class="project-title-row"><h3>Controle de estoque</h3><span class="project-arrow" aria-hidden="true">↗</span></div><p>Planilha com indicadores, fórmulas de estoque, classificação de produtos e alertas de reposição. Projeto desenvolvido para demonstrar organização de dados.</p></div></article>
-          <article class="project-card" data-category="design"><div class="project-image project-image-tall"><button type="button" class="project-zoom" aria-label="Ampliar imagem: Post para sorteio"><img src="post-sorteio.webp" alt="Arte original de sorteio de corte de cabelo em preto e amarelo" loading="lazy"></button></div><div class="project-info"><div class="project-tags"><span>Canva</span><span>Post Instagram</span></div><div class="project-title-row"><h3>Post para sorteio</h3><span class="project-arrow" aria-hidden="true">↗</span></div><p>Arte promocional para redes sociais, com contraste, tipografia expressiva e destaque para a data do sorteio.</p></div></article>
-          <article class="project-card" data-category="design"><div class="project-image"><button type="button" class="project-zoom" aria-label="Ampliar imagem: Monograma de casamento"><img src="logo-casamento.webp" alt="Logo de casamento Letícia e Gabriel, com iniciais e ilustrações florais em fundo coral" loading="lazy"></button></div><div class="project-info"><div class="project-tags"><span>Identidade visual</span><span>Casamento</span></div><div class="project-title-row"><h3>Monograma de casamento</h3><span class="project-arrow" aria-hidden="true">↗</span></div><p>Identidade visual delicada com iniciais, elementos florais e composição para materiais de casamento.</p></div></article>
-          <article class="project-card" data-category="design"><div class="project-image"><button type="button" class="project-zoom" aria-label="Ampliar imagem: Banner para YouTube"><img src="banner-youtube.webp" alt="Banner de YouTube original com formas azul e roxo, controle de videogame e o nome Rian Alves" loading="lazy"></button></div><div class="project-info"><div class="project-tags"><span>Canva</span><span>Banner</span></div><div class="project-title-row"><h3>Banner para YouTube</h3><span class="project-arrow" aria-hidden="true">↗</span></div><p>Arte digital para canal de jogos, combinando elementos geométricos, identidade gamer e chamadas visuais.</p></div></article>
-          <article class="project-card" data-category="design"><div class="project-image"><button type="button" class="project-zoom" aria-label="Ampliar imagem: Cartão de agradecimento"><img src="cartao-agradecimento.webp" alt="Cartão preto e branco com a frase Obrigado pela compra e ilustração divertida" loading="lazy"></button></div><div class="project-info"><div class="project-tags"><span>Canva</span><span>Material de loja</span></div><div class="project-title-row"><h3>Cartão de agradecimento</h3><span class="project-arrow" aria-hidden="true">↗</span></div><p>Peça simples para acompanhar pedidos e aproximar uma marca de seus clientes.</p></div></article>
-          <article class="project-card" data-category="design"><div class="project-image"><button type="button" class="project-zoom" aria-label="Ampliar imagem: Ficha de treino de calistenia"><img src="ficha-calistenia.webp" alt="Ficha de inscrição de treino de calistenia com campos de nome, medidas e objetivos" loading="lazy"></button></div><div class="project-info"><div class="project-tags"><span>Formulário</span><span>Diagramação</span></div><div class="project-title-row"><h3>Ficha de treino de calistenia</h3><span class="project-arrow" aria-hidden="true">↗</span></div><p>Modelo de inscrição com campos organizados para informações do aluno, medidas e objetivos do treino.</p></div></article>
-        </div>
-        <p class="project-note"><span>ⓘ</span> Os exemplos incluem artes e um projeto demonstrativo com dados fictícios. A apresentação não representa avaliações ou contratos de clientes.</p>
-      </div>
-    </section>
-
-    <section class="section services-section" id="servicos">
-      <div class="container"><div class="section-top"><div><p class="section-label">02 / O QUE POSSO DESENVOLVER</p><h2>Habilidades que viram <em>soluções.</em></h2></div><p class="section-lead">Serviços digitais de escopo claro, desenvolvidos de acordo com cada necessidade e com compromisso de revisão.</p></div>
-        <div class="services-grid">
-          <div class="service-card"><span class="service-number">01</span><div class="service-icon" aria-hidden="true">✳</div><h3>Design para redes sociais</h3><p>Posts, banners e materiais visuais com organização das informações e atenção à identidade visual.</p><span class="service-keyword">CANVA / DESIGN</span></div>
-          <div class="service-card"><span class="service-number">02</span><div class="service-icon" aria-hidden="true">▦</div><h3>Planilhas e organização</h3><p>Formatação de tabelas, controles simples, cadastro e organização de dados para uso cotidiano.</p><span class="service-keyword">EXCEL / DADOS</span></div>
-          <div class="service-card"><span class="service-number">03</span><div class="service-icon" aria-hidden="true">▤</div><h3>Documentos e apresentações</h3><p>Digitação, formatação de documentos e preparação de apresentações claras e bem estruturadas.</p><span class="service-keyword">WORD / PDF</span></div>
+        <div class="term-body" id="term-body" aria-live="polite"></div>
+        <form class="term-input" id="term-form" autocomplete="off">
+          <label for="term-in" class="prompt">rian@dev <b>~</b> $</label>
+          <input id="term-in" type="text" spellcheck="false" aria-label="Comando do terminal" placeholder="digite ajuda">
+        </form>
+        <div class="term-chips" aria-label="Comandos rápidos">
+          <button type="button" data-cmd="ajuda">ajuda</button>
+          <button type="button" data-cmd="projetos">projetos</button>
+          <button type="button" data-cmd="nova">nova</button>
+          <button type="button" data-cmd="stack">stack</button>
         </div>
       </div>
     </section>
 
-    <section class="section about-section" id="sobre">
-      <div class="container about-grid"><div class="about-visual" aria-hidden="true"><div class="about-lines"></div><div class="about-monogram">RA<span>↗</span></div><div class="about-ribbon">APRENDER · CRIAR · MELHORAR</div></div><div class="about-content"><p class="section-label">03 / UM POUCO SOBRE MIM</p><h2>Em constante <em>evolução.</em></h2><p>Sou estudante de Análise e Desenvolvimento de Sistemas pela Estácio. Também estudei Informática e Design Gráfico na Microlins e gosto de transformar ideias em projetos concretos.</p><p>Meu portfólio reúne trabalhos visuais, experiências de estudo e projetos demonstrativos. Estou desenvolvendo minha atuação como freelancer, com foco em comunicação clara, aprendizado contínuo e entregas cuidadosas.</p><div class="skills"><span>Design gráfico</span><span>Canva</span><span>Microsoft Excel</span><span>Microsoft Word</span><span>Organização de dados</span></div></div></div>
-    </section>
-
-    <section class="section contact-section" id="contato"><div class="container contact-wrap"><div><p class="section-label">04 / VAMOS CONVERSAR?</p><h2>Tem um projeto <em>em mente?</em></h2><p>Veja meus projetos no GitHub. Avalio demandas conforme o escopo, o prazo e minhas habilidades.</p></div><div class="contact-actions"><a class="button button-dark" href="https://github.com/RianAlvesTi" target="_blank" rel="noopener noreferrer">Ver GitHub <span aria-hidden="true">↗</span></a></div></div></section>
-  </main>
-  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand">RA<span>.</span> <small>Portfólio pessoal</small></div><p>© <span id="year">2026</span> Rian Alves. Feito com atenção aos detalhes.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
-  <!-- Visualização ampliada das artes -->
-  <dialog class="project-lightbox" id="project-lightbox" aria-labelledby="lightbox-title" aria-describedby="lightbox-description">
-    <div class="lightbox-panel">
-      <div class="lightbox-bar">
-        <h2 id="lightbox-title">Projeto</h2>
-        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar imagem ampliada">✕</button>
-      </div>
-      <div class="lightbox-media">
-        <img id="lightbox-image" src="" alt="">
-      </div>
-      <div class="lightbox-footer">
-        <p id="lightbox-description"></p>
-        <a id="lightbox-full-image" target="_blank" rel="noopener noreferrer">Abrir imagem em nova aba ↗</a>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><b>✦</b><span>C# · WPF</span><b>✦</b><span>Godot 4</span><b>✦</b><span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>React</span><b>✦</b><span>Firebase</span><b>✦</b><span>Cloudflare</span><b>✦</b><span>WebRTC</span><b>✦</b><span>IA local</span><b>✦</b>
+        <span>Python</span><b>✦</b><span>C# · WPF</span><b>✦</b><span>Godot 4</span><b>✦</b><span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>React</span><b>✦</b><span>Firebase</span><b>✦</b><span>Cloudflare</span><b>✦</b><span>WebRTC</span><b>✦</b><span>IA local</span><b>✦</b>
       </div>
     </div>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="projects" id="projetos">
+      <div class="wrap section-head reveal">
+        <p class="kicker">01 / projetos</p>
+        <h2>Cinco programas. <em>Todos rodando de verdade.</em></h2>
+        <p class="section-lead">Cada projeto tem uma demonstração aqui mesmo: mexa, clique e teste. Onde dá para baixar ou abrir, é um clique.</p>
+      </div>
+
+      <nav class="proj-rail wrap" aria-label="Pular para um projeto">
+        <a href="#nova" style="--c:var(--nova)"><img src="img/nova-icone.webp" alt="" width="22" height="22">Nova</a>
+        <a href="#minhas-planilhas" style="--c:var(--plan)"><img src="img/justone-raposa.webp" alt="" width="22" height="22">Minhas Planilhas</a>
+        <a href="#extreme-mx" style="--c:var(--mx)"><span class="rail-ico">MX</span>Extreme MX</a>
+        <a href="#aurora" style="--c:var(--aur)"><img src="img/aurora-icone.webp" alt="" width="22" height="22">Aurora</a>
+        <a href="#resenha" style="--c:var(--res)"><img src="img/resenha-icone.webp" alt="" width="22" height="22">Resenha</a>
+      </nav>
+
+      <!-- NOVA -->
+      <article class="project wrap reveal" id="nova" style="--c:var(--nova)">
+        <div class="p-info">
+          <div class="p-head">
+            <img class="p-icon" src="img/nova-icone.webp" alt="Ícone da Nova" width="56" height="56">
+            <div>
+              <p class="p-num">01 · assistente pessoal</p>
+              <h3>Nova</h3>
+            </div>
+          </div>
+          <p class="badge badge-private"><span></span>Uso pessoal · V6.14</p>
+          <p class="p-desc">Assistente por voz que roda <strong>100% no meu PC</strong>, sem custo por uso. Eu falo "Nova…" e ela entende o pedido com um modelo de IA local, executa no Windows e responde com voz, personalidade e memória.</p>
+          <ul class="p-list">
+            <li>Abre e fecha programas, janelas e abas, mexe no volume e nos arquivos</li>
+            <li>Lembretes, rotinas e "a cada 2 horas me lembra de beber água"</li>
+            <li>Manda e baixa arquivos do WhatsApp, só depois de eu confirmar</li>
+            <li>Modo jogo: fica quieta e escondida enquanto eu jogo</li>
+            <li>Refatorada de ~97 mil para ~15 mil linhas sem perder funções</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>Ollama (IA local)</li><li>faster-whisper</li><li>edge-tts</li><li>PySide6</li><li>SQLite</li><li>pywin32</li></ul>
+          <p class="p-note">Projeto particular, feito sob medida para o meu PC. Não é distribuído.</p>
+        </div>
+        <div class="p-demo demo-nova" aria-label="Demonstração da Nova">
+          <div class="demo-frame">
+            <div class="demo-top"><span>NOVA</span><span class="nova-state" id="nova-state">dormindo</span></div>
+            <div class="orb-wrap"><div class="orb" id="nova-orb"><i></i><i></i><img src="img/nova-icone.webp" alt="Ícone da Nova" width="120" height="120"></div></div>
+            <div class="nova-log" id="nova-log" aria-live="polite">
+              <p class="sys">Escolha uma fala abaixo e veja a Nova trabalhar.</p>
+            </div>
+          </div>
+          <div class="demo-actions" id="nova-actions">
+            <button type="button" data-i="0">“Abre o Spotify e põe o volume em 30”</button>
+            <button type="button" data-i="1">“Envia mensagem para o Lucas: pergunta se ele vai participar da reunião às 4 horas”</button>
+            <button type="button" data-i="2">“A cada 2 horas me lembra de beber água”</button>
+            <button type="button" data-i="3">“Quanto é 18% de 2.350?”</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- MINHAS PLANILHAS -->
+      <article class="project wrap reveal flip" id="minhas-planilhas" style="--c:var(--plan)">
+        <div class="p-info">
+          <div class="p-head">
+            <img class="p-icon" src="img/justone-raposa.webp" alt="Mascote raposa da Just One" width="56" height="56">
+            <div>
+              <p class="p-num">02 · app de finanças</p>
+              <h3>Minhas Planilhas</h3>
+            </div>
+          </div>
+          <p class="badge badge-live"><span></span>No ar · à venda</p>
+          <p class="p-desc">App de finanças pessoais em formato de planilha, que funciona no celular e no PC e faz sozinho o que numa planilha comum é trabalho manual. Virou produto: tem login, sincronização na nuvem e licença por Pix.</p>
+          <ul class="p-list">
+            <li>Lança salário e contas no dia certo e pede confirmação</li>
+            <li>Fatura do cartão com parcelas futuras e limite disponível</li>
+            <li>Importa extrato e fatura do banco (Excel, CSV, OFX e PDF)</li>
+            <li>Fórmulas próprias (=SOMA, =SE…), painel de análises e "Posso comprar?"</li>
+            <li>Instala como app (PWA) e abre sem internet</li>
+          </ul>
+          <ul class="chips"><li>JavaScript</li><li>HTML/CSS</li><li>PWA</li><li>Service Worker</li><li>Firebase Auth</li><li>Firestore</li><li>Playwright</li></ul>
+          <div class="p-cta">
+            <a class="btn btn-accent" href="https://minhas-planilhas-dfe34.web.app" target="_blank" rel="noopener noreferrer">Abrir o app ↗</a>
+            <a class="btn btn-ghost" href="https://minhasplanilhas.web.app" target="_blank" rel="noopener noreferrer">Site do produto ↗</a>
+          </div>
+        </div>
+        <div class="p-demo demo-plan" aria-label="Telas do Minhas Planilhas">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <img id="plan-img" src="img/planilhas-1.webp" alt="Tela do painel com próximos pagamentos e alertas" width="540" height="1169" loading="lazy">
+            </div>
+          </div>
+          <div class="seg" role="tablist" aria-label="Escolher tela">
+            <button type="button" role="tab" aria-selected="true" data-src="img/planilhas-1.webp" data-alt="Painel com próximos pagamentos e alertas inteligentes">Painel</button>
+            <button type="button" role="tab" aria-selected="false" data-src="img/planilhas-2.webp" data-alt="Aba de planilha com receitas e contas">Planilha</button>
+            <button type="button" role="tab" aria-selected="false" data-src="img/planilhas-3.webp" data-alt="Fatura do cartão com compras parceladas">Fatura</button>
+            <button type="button" role="tab" aria-selected="false" data-src="img/planilhas-4.webp" data-alt="Relatório do mês">Relatório</button>
+            <button type="button" role="tab" aria-selected="false" data-src="img/planilhas-5.webp" data-alt="Simulação Posso comprar?">Posso comprar?</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- EXTREME MX -->
+      <article class="project wrap reveal" id="extreme-mx" style="--c:var(--mx)">
+        <div class="p-info">
+          <div class="p-head">
+            <span class="p-icon p-icon-mx">MX</span>
+            <div>
+              <p class="p-num">03 · jogo 3D</p>
+              <h3>Extreme MX</h3>
+            </div>
+          </div>
+          <p class="badge badge-show"><span></span>Vitrine · v0.17</p>
+          <p class="p-desc">Jogo de motocross visto de dentro do capacete: corridas, saltos gigantes e 12 manobras no ar. Sozinho, em dois no mesmo PC ou online com até 6 pilotos, no Windows e no Linux.</p>
+          <ul class="p-list">
+            <li>4 pistas, 3 arenas de freestyle e 12 desafios com estrelas</li>
+            <li>Online até 6 pilotos e tela dividida para dois</li>
+            <li>Manobras animadas com captura de movimento (mocap)</li>
+            <li>Garagem com 5 motos, 5 capacetes e 7 sons de motor</li>
+            <li>35 conquistas, narrador em português e menus PT/EN</li>
+          </ul>
+          <ul class="chips"><li>Godot 4.7</li><li>GDScript (~70 mil linhas)</li><li>Blender</li><li>Mocap</li><li>Multiplayer</li><li>Python</li></ul>
+          <p class="p-note">O jogo ainda não é distribuído: aqui fica a vitrine.</p>
+        </div>
+        <div class="p-demo demo-mx" aria-label="Galeria e teste de manobras do Extreme MX">
+          <div class="mx-stage" id="mx-stage">
+            <img id="mx-img" src="img/extreme-capa.webp" alt="Capa do Extreme MX: piloto fazendo a manobra Superman" width="1232" height="706" loading="lazy">
+            <div class="mx-hud">
+              <span class="mx-score">PONTOS <b id="mx-score">0</b></span>
+              <span class="mx-combo" id="mx-combo"></span>
+            </div>
+            <div class="mx-pop" id="mx-pop" aria-live="polite"></div>
+          </div>
+          <div class="mx-thumbs" id="mx-thumbs">
+            <button type="button" aria-pressed="true" data-src="img/extreme-capa.webp" data-alt="Capa do Extreme MX"><img src="img/extreme-capa.webp" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="img/extreme-1.webp" data-alt="Salto em grupo"><img src="img/extreme-1.webp" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="img/extreme-2.webp" data-alt="Corrida no cânion"><img src="img/extreme-2.webp" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="img/extreme-3.webp" data-alt="Manobra na neve"><img src="img/extreme-3.webp" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="img/extreme-4.webp" data-alt="Freestyle nos telhados"><img src="img/extreme-4.webp" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-src="img/extreme-5.webp" data-alt="Arena do estádio à noite"><img src="img/extreme-5.webp" alt="" loading="lazy"></button>
+          </div>
+          <div class="mx-keys">
+            <p>Faça uma manobra: aperte <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>U</kbd> (com <kbd>Shift</kbd> sai a variação) ou clique:</p>
+            <div class="mx-btns" id="mx-btns">
+              <button type="button" data-k="j"><kbd>J</kbd> Superman</button>
+              <button type="button" data-k="k"><kbd>K</kbd> Nac-Nac</button>
+              <button type="button" data-k="l"><kbd>L</kbd> Heel Clicker</button>
+              <button type="button" data-k="u"><kbd>U</kbd> Captain Morgan</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- AURORA -->
+      <article class="project wrap reveal flip" id="aurora" style="--c:var(--aur)">
+        <div class="p-info">
+          <div class="p-head">
+            <img class="p-icon" src="img/aurora-icone.webp" alt="Ícone da Aurora" width="56" height="56">
+            <div>
+              <p class="p-num">04 · app para Windows 11</p>
+              <h3>Aurora</h3>
+            </div>
+          </div>
+          <p class="badge badge-live"><span></span>Download grátis · código aberto</p>
+          <p class="p-desc">Personalizador visual leve para o Windows 11, sempre com volta garantida: na primeira vez ele guarda como o Windows estava e o botão <strong>Desfazer tudo</strong> volta exatamente a isso.</p>
+          <ul class="p-list">
+            <li>Visuais prontos de 1 clique, com prévia antes de aplicar</li>
+            <li>10 estilos de Alt+Tab com as janelas ao vivo</li>
+            <li>Mais de 30 barras de tarefas e Menu Iniciar, com teste ao vivo</li>
+            <li>Busca rápida no Alt+Espaço, cursores próprios e pastas coloridas</li>
+            <li>Instalador com atualização automática em 1 clique</li>
+          </ul>
+          <ul class="chips"><li>C#</li><li>.NET 10</li><li>WPF</li><li>Win32 API</li><li>Windhawk</li><li>Python (arte)</li><li>PowerShell</li></ul>
+          <div class="p-cta">
+            <a class="btn btn-accent" href="https://github.com/RianAlvesTi/aurora/releases/latest/download/Instalar-Aurora.exe">Baixar para Windows ⬇</a>
+            <a class="btn btn-ghost" href="https://github.com/RianAlvesTi/aurora" target="_blank" rel="noopener noreferrer">Código no GitHub ↗</a>
+          </div>
+        </div>
+        <div class="p-demo demo-aur" aria-label="Demonstração do Alt+Tab da Aurora">
+          <div class="aur-desk" id="aur-desk" data-style="fileira">
+            <div class="aur-win" style="--h:265"><span></span><b>Navegador</b></div>
+            <div class="aur-win" style="--h:200"><span></span><b>Código</b></div>
+            <div class="aur-win" style="--h:320"><span></span><b>Música</b></div>
+            <div class="aur-win" style="--h:150"><span></span><b>Planilha</b></div>
+            <div class="aur-win" style="--h:20"><span></span><b>Jogo</b></div>
+            <p class="aur-label">Alt+Tab · <span id="aur-name">Fileira</span></p>
+          </div>
+          <div class="seg" role="radiogroup" aria-label="Estilo do Alt+Tab" id="aur-styles">
+            <button type="button" role="radio" aria-checked="true" data-s="fileira">Fileira</button>
+            <button type="button" role="radio" aria-checked="false" data-s="carrossel">Carrossel</button>
+            <button type="button" role="radio" aria-checked="false" data-s="grade">Grade</button>
+            <button type="button" role="radio" aria-checked="false" data-s="pilha">Pilha 3D</button>
+            <button type="button" role="radio" aria-checked="false" data-s="arco">Arco</button>
+          </div>
+          <img class="aur-shot" src="img/aurora-painel.webp" alt="Painel real da Aurora na tela de Alt+Tab" width="1400" height="737" loading="lazy">
+        </div>
+      </article>
+
+      <!-- RESENHA -->
+      <article class="project wrap reveal" id="resenha" style="--c:var(--res)">
+        <div class="p-info">
+          <div class="p-head">
+            <img class="p-icon" src="img/resenha-icone.webp" alt="Ícone do Resenha" width="56" height="56">
+            <div>
+              <p class="p-num">05 · app de call</p>
+              <h3>Resenha</h3>
+            </div>
+          </div>
+          <p class="badge badge-private"><span></span>Uso pessoal · para a turma</p>
+          <p class="p-desc">App para ficar em call com os amigos e transmitir a tela (jogos e filmes) em alta qualidade. Servidor próprio na Cloudflare, de graça, sem anúncio e sem limite de qualidade. Tem versão para PC e Android, com atualização automática.</p>
+          <ul class="p-list">
+            <li>Transmissão até 1440p a 60 fps, codificada pela placa de vídeo (H.265/AV1)</li>
+            <li>Voz Opus com supressão de ruído e volume de cada amigo de 0 a 300%</li>
+            <li>O som da call não entra na transmissão: ninguém ouve eco</li>
+            <li>App Android de 650 KB que mantém a call com a tela bloqueada</li>
+            <li>Teto de uso mensal automático para nunca gerar cobrança</li>
+          </ul>
+          <ul class="chips"><li>TypeScript</li><li>React</li><li>Vite</li><li>Electron</li><li>WebRTC</li><li>Cloudflare Workers</li><li>Cloudflare Realtime</li><li>Android</li></ul>
+          <p class="p-note">Projeto particular, só para o meu grupo de amigos. Não é distribuído.</p>
+        </div>
+        <div class="p-demo demo-res" aria-label="Comparação de qualidade de transmissão do Resenha">
+          <div class="res-card">
+            <div class="demo-top"><span>Modo de transmissão</span><span class="res-live"><i></i>AO VIVO</span></div>
+            <div class="seg" role="radiogroup" aria-label="Modo de transmissão" id="res-modes">
+              <button type="button" role="radio" aria-checked="true" data-m="jogo">Jogo</button>
+              <button type="button" role="radio" aria-checked="false" data-m="filme">Filme</button>
+              <button type="button" role="radio" aria-checked="false" data-m="max">Máxima</button>
+              <button type="button" role="radio" aria-checked="false" data-m="fraca">Internet fraca</button>
+            </div>
+            <div class="res-big">
+              <div><span id="res-res">1080p</span><small>resolução</small></div>
+              <div><span id="res-fps">60</span><small>fps</small></div>
+              <div><span id="res-up">~14</span><small>Mbps de upload</small></div>
+            </div>
+            <div class="res-bars">
+              <div class="res-row"><span>Resenha</span><div class="bar"><i id="res-bar" style="--w:75%"></i></div><b id="res-bar-l">1080p · 60</b></div>
+              <div class="res-row muted"><span>Discord grátis</span><div class="bar"><i style="--w:25%"></i></div><b>720p · 30</b></div>
+            </div>
+            <p class="res-foot">Quem transmite envia o vídeo uma vez só para o servidor de mídia; ele repassa para cada amigo. O upload não depende de quantos estão assistindo.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="stack wrap" id="stack">
+      <div class="section-head reveal">
+        <p class="kicker">02 / stack</p>
+        <h2>O que eu uso <em>para construir.</em></h2>
+        <p class="section-lead">Passe o mouse ou toque numa tecnologia para ver em quais projetos ela aparece.</p>
+      </div>
+      <div class="stack-grid reveal">
+        <div class="stack-col">
+          <h3>Linguagens</h3>
+          <ul class="tech" id="tech-list">
+            <li tabindex="0" data-p="nova extreme">Python</li>
+            <li tabindex="0" data-p="aurora">C#</li>
+            <li tabindex="0" data-p="extreme">GDScript</li>
+            <li tabindex="0" data-p="planilhas resenha">JavaScript</li>
+            <li tabindex="0" data-p="resenha">TypeScript</li>
+            <li tabindex="0" data-p="planilhas resenha aurora">HTML/CSS · XAML</li>
+          </ul>
+        </div>
+        <div class="stack-col">
+          <h3>Frameworks e motores</h3>
+          <ul class="tech">
+            <li tabindex="0" data-p="aurora">.NET 10 · WPF</li>
+            <li tabindex="0" data-p="extreme">Godot 4</li>
+            <li tabindex="0" data-p="resenha">React · Vite</li>
+            <li tabindex="0" data-p="resenha">Electron</li>
+            <li tabindex="0" data-p="nova">PySide6</li>
+            <li tabindex="0" data-p="planilhas">PWA</li>
+          </ul>
+        </div>
+        <div class="stack-col">
+          <h3>Nuvem, dados e IA</h3>
+          <ul class="tech">
+            <li tabindex="0" data-p="planilhas">Firebase</li>
+            <li tabindex="0" data-p="resenha">Cloudflare</li>
+            <li tabindex="0" data-p="resenha">WebRTC</li>
+            <li tabindex="0" data-p="nova">Ollama · IA local</li>
+            <li tabindex="0" data-p="nova">Whisper</li>
+            <li tabindex="0" data-p="nova">SQLite</li>
+          </ul>
+        </div>
+        <div class="stack-col">
+          <h3>Ferramentas</h3>
+          <ul class="tech">
+            <li tabindex="0" data-p="nova aurora extreme planilhas resenha">Git · GitHub</li>
+            <li tabindex="0" data-p="extreme">Blender</li>
+            <li tabindex="0" data-p="planilhas">Playwright</li>
+            <li tabindex="0" data-p="nova">PyInstaller</li>
+            <li tabindex="0" data-p="aurora">PowerShell</li>
+            <li tabindex="0" data-p="resenha">Android · Gradle</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stack-map reveal" id="stack-map" aria-live="polite">
+        <span data-id="nova" style="--c:var(--nova)">Nova</span>
+        <span data-id="planilhas" style="--c:var(--plan)">Minhas Planilhas</span>
+        <span data-id="extreme" style="--c:var(--mx)">Extreme MX</span>
+        <span data-id="aurora" style="--c:var(--aur)">Aurora</span>
+        <span data-id="resenha" style="--c:var(--res)">Resenha</span>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="about wrap" id="sobre">
+      <div class="section-head reveal">
+        <p class="kicker">03 / sobre</p>
+        <h2>Aprendo construindo <em>coisas que resolvem problemas reais.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> na Estácio (4º período). Antes, estudei Informática e Design Gráfico na Microlins, e esse olhar de design aparece em cada tela que eu faço.</p>
+          <p>Meu jeito de aprender é escolher um problema do meu dia e transformar em programa: queria controlar o PC por voz, nasceu a Nova. Queria organizar minhas finanças sem trabalho manual, nasceu o Minhas Planilhas. Queria jogar com os amigos sem perder qualidade na transmissão, nasceu o Resenha.</p>
+          <p>Em cada projeto, a ideia, as decisões e os testes são meus. Para escrever o código eu trabalho junto com IA (Claude Code): explico o que quero, acompanho cada mudança e testo até ficar do jeito certo. Assim consigo levar o projeto até o fim, com instalador, atualização automática e um README que qualquer pessoa entende.</p>
+        </div>
+        <ol class="timeline reveal">
+          <li><span>Base</span><p>Informática e Design Gráfico · Microlins</p></li>
+          <li><span>Agora</span><p>ADS · Estácio, 4º período</p></li>
+          <li><span>Nov 2026</span><p>Minhas Planilhas no ar, com login e licença por Pix</p></li>
+          <li><span>Dez 2026</span><p>Nova V6, Extreme MX 0.17, Aurora 0.8 e Resenha 0.2</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="contact wrap reveal" id="contato">
+      <div class="contact-card">
+        <p class="kicker">04 / contato</p>
+        <h2>Bora conversar sobre código?</h2>
+        <p>Estou aberto a estágio, freelas e projetos em equipe. O melhor lugar para me achar e ver o código é o GitHub.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/RianAlvesTi" target="_blank" rel="noopener noreferrer">github.com/RianAlvesTi ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/RianAlvesTi/aurora/releases/latest/download/Instalar-Aurora.exe">Testar a Aurora ⬇</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span class="logo-name">rian<span>.dev</span></span>
+    <p>© <span id="year">2026</span> Rian Alves</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <!-- Paleta de atalhos (Ctrl+K) -->
+  <dialog class="cmdk" id="cmdk" aria-label="Ir para">
+    <form method="dialog" class="cmdk-box" id="cmdk-form">
+      <input id="cmdk-in" type="text" placeholder="Procurar projeto, seção ou ação…" autocomplete="off" spellcheck="false" aria-label="Procurar">
+      <ul id="cmdk-list" role="listbox" aria-label="Resultados"></ul>
+      <p class="cmdk-foot"><kbd>↑</kbd><kbd>↓</kbd> navegar · <kbd>Enter</kbd> abrir · <kbd>Esc</kbd> fechar</p>
+    </form>
   </dialog>
 </body>
 </html>
